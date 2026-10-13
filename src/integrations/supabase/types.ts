@@ -14,7 +14,81 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      events: {
+        Row: {
+          created_at: string
+          device_id: string
+          hr: number | null
+          id: number
+          spo2: number | null
+          steps: number | null
+          temp: number | null
+          type: string
+        }
+        Insert: {
+          created_at?: string
+          device_id: string
+          hr?: number | null
+          id?: number
+          spo2?: number | null
+          steps?: number | null
+          temp?: number | null
+          type: string
+        }
+        Update: {
+          created_at?: string
+          device_id?: string
+          hr?: number | null
+          id?: number
+          spo2?: number | null
+          steps?: number | null
+          temp?: number | null
+          type?: string
+        }
+        Relationships: []
+      }
+      readings: {
+        Row: {
+          created_at: string
+          device_id: string
+          finger_on: boolean
+          hr: number | null
+          id: number
+          pressure: number | null
+          spo2: number | null
+          steps: number | null
+          temp: number | null
+          uptime_s: number | null
+          wifi_rssi: number | null
+        }
+        Insert: {
+          created_at?: string
+          device_id: string
+          finger_on?: boolean
+          hr?: number | null
+          id?: number
+          pressure?: number | null
+          spo2?: number | null
+          steps?: number | null
+          temp?: number | null
+          uptime_s?: number | null
+          wifi_rssi?: number | null
+        }
+        Update: {
+          created_at?: string
+          device_id?: string
+          finger_on?: boolean
+          hr?: number | null
+          id?: number
+          pressure?: number | null
+          spo2?: number | null
+          steps?: number | null
+          temp?: number | null
+          uptime_s?: number | null
+          wifi_rssi?: number | null
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
