@@ -279,11 +279,6 @@ Contributions can include:
 
 If you would like to contribute, fork the repository, make your changes and submit a pull request.
 
-## 16. License
-
-Add your chosen open-source license to this repository (for example, MIT) before describing the project as licensed under it.
-
----
 
 ## Project Summary
 
