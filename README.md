@@ -128,6 +128,7 @@ The wearable is associated with a web dashboard that gives caregivers a convenie
 - Online/offline device indication.
 
 The dashboard is intended to make the sensor data easier to understand without requiring the caregiver to inspect the wearable itself.
+Access the dashboard here https://wearable-sdgs.lovable.app
 
 ## 8. Mobile Notifications and Emergency Alerts
 
