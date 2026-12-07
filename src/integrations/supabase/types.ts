@@ -25,6 +25,7 @@ export type Database = {
           temp: number | null
           type: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           device_id: string
@@ -61,6 +62,7 @@ export type Database = {
           uptime_s: number | null
           wifi_rssi: number | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           device_id: string
